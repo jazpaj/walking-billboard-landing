@@ -210,8 +210,11 @@
   .wb-footer a:hover { color: var(--text); }
 
   /* RESPONSIVE */
-  @media (max-width: 1060px) {
-    .wb-note-1 { left: -110px; } .wb-note-2 { right: -80px; } .wb-note-3 { left: -100px; }
+  @media (max-width: 1440px) {
+    .wb-note-1 { left: -120px; } .wb-note-2 { right: -80px; } .wb-note-3 { left: -90px; }
+  }
+  @media (max-width: 1280px) {
+    .wb-note-1 { left: -40px; } .wb-note-2 { right: -50px; } .wb-note-3 { left: -30px; }
   }
   @media (max-width: 900px) {
     .wb-sec { padding: 84px 0; }
@@ -222,6 +225,7 @@
     .wb-split-head { position: static; }
     .wb-stage { height: 600px; margin-top: 10px; }
     .wb-rig { transform: rotateY(-8deg) rotateX(5deg) scale(.92); }
+    .wb-note-1 { left: -110px; } .wb-note-2 { right: -80px; } .wb-note-3 { left: -100px; }
     .wb-steps { grid-template-columns: 1fr; gap: 56px; margin-top: 56px; }
     .wb-steps::before { display: none; }
     .wb-step-num { font-size: 92px; margin-bottom: 12px; }
@@ -239,10 +243,11 @@
     .wb-final h2 { font-size: clamp(40px, 12vw, 60px); }
     .wb-nav .wb-btn { display: none; }
     .wb-logo img { height: 44px; }
-    .wb-note { width: 210px; font-size: 12px; padding: 11px 12px; }
-    .wb-note-1 { left: -40px; top: 40px; }
-    .wb-note-2 { right: -44px; top: 270px; }
-    .wb-note-3 { left: -36px; bottom: 50px; }
+    .wb-rig { transform: rotateY(-8deg) rotateX(5deg) scale(.86); }
+    .wb-note { width: 200px; font-size: 12px; padding: 11px 12px; }
+    .wb-note-1 { left: -8px; top: 40px; }
+    .wb-note-2 { right: -12px; top: 270px; }
+    .wb-note-3 { left: 2px; bottom: 50px; }
     .wb-tl li { grid-template-columns: 56px 1fr; gap: 26px; }
     .wb-tl::before { left: 68px; } .wb-tl li::after { left: 64px; }
   }
